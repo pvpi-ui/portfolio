@@ -1,0 +1,348 @@
+<!DOCTYPE HTML>
+<!DOCTYPE HTML>
+<!--
+    Fractal by HTML5 UP
+    html5up.net | @ajlkn
+    Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+-->
+<html>
+    <head>
+        <title>Site portfolio de Mr.Teuve</title>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+        <link rel="stylesheet" href="assets/css/main.css" />
+        <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+    </head>
+    <body class="is-preload">
+
+        <!-- Header -->
+            <header id="header">
+                <div class="content">
+                    <h1><a href="#">Pape Ousmane Teuve</a></h1>
+                    <p>Bonjour, je suis Pape Ousmane Teuve.</p>
+                    <p>Futur spécialiste en Cybersécurité & Administrateur Réseaux. </p>
+                    <ul class="actions">
+                        <li><a href="#one" class="button icon solid fa-chevron-down scrolly">Afficher plus</a></li>
+                    </ul>
+                </div>
+                <div class="image phone"><div class="inner"><img src="images/TOF.jpeg" alt="" /></div></div>
+            </header>
+
+        <!-- One: PROJETS -->
+            <section id="one" class="wrapper style2 special" style="background-color: #1b222c !important;">
+                
+                <style>
+                    /* Style pour le grand titre principal */
+                    .titre-section-projets {
+                        font-size: 2.5rem;
+                        font-weight: bold;
+                        text-transform: uppercase;
+                        letter-spacing: 2px;
+                        margin-bottom: 3rem; /* Crée de l'espace avec les 3 blocs du dessous */
+                        color: #ffffff;
+                    }
+
+                    /* Le conteneur parent qui aligne les 3 colonnes */
+                    .conteneur-trois-parties {
+                        display: flex;
+                        justify-content: space-between;
+                        gap: 20px;
+                        width: 100%;
+                        box-sizing: border-box;
+                    }
+
+                    /* Style de chacun des 3 blocs */
+                    .bloc-partie {
+                        flex: 1;
+                        padding: 30px 20px;
+                        background: rgba(255, 255, 255, 0.05); /* Fond transparent */
+                        border: 1px solid rgba(255, 255, 255, 0.1);
+                        border-radius: 6px;
+                        text-align: center;
+                        transition: all 0.3s ease; /* Transition fluide pour le hover */
+                    }
+
+                    /* Effet Hover pour la mise en évidence des blocs */
+                    .bloc-partie:hover {
+                        transform: translateY(-5px) scale(1.02);
+                        background: rgba(255, 255, 255, 0.08);
+                        border-color: #007acc;
+                        box-shadow: 0 10px 20px rgba(0, 122, 204, 0.2);
+                    }
+
+                    /* Écritures plus claires en blanc brillant */
+                    .bloc-partie p {
+                        color: #e0e0e0 !important;
+                    }
+
+                    /* Style de l'espace / bouton pour le lien */
+                    .espace-lien {
+                        display: inline-block;
+                        margin-top: 20px;
+                        padding: 10px 25px;
+                        background-color: #ffffff;
+                        color: #222222 !important;
+                        text-decoration: none;
+                        font-weight: bold;
+                        border-radius: 4px;
+                        transition: background 0.3s ease, transform 0.2s ease;
+                    }
+
+                    .espace-lien:hover {
+                        background-color: #f0f0f0;
+                        transform: translateY(-2px);
+                    }
+
+                    /* Responsive : les blocs s'empilent sur mobile */
+                    @media (max-width: 736px) {
+                        .titre-section-projets {
+                            font-size: 2rem;
+                            margin-bottom: 2rem;
+                        }
+                        .conteneur-trois-parties {
+                            flex-direction: column;
+                            gap: 30px;
+                        }
+                    }
+                </style>
+
+                <h2 class="titre-section-projets">PROJETS</h2>
+
+                <div class="conteneur-trois-parties">
+                    
+                    <div class="bloc-partie">
+                        <h3>Conception de réseaux LAN pour l'entreprise CDIS</h3>
+                        <p>Modélisation complète de la topologie réseau d'une petite entreprise afin de garantir une communication fluide, performante et hautement sécurisée entre les différents services. Le projet a consisté à segmenter le trafic réseau pour isoler les services sensibles (Direction, Ressources Humaines) des utilisateurs standards et des invités, tout en automatisant l'attribution des configurations IP.</p>
+                    </div>
+
+                    <div class="bloc-partie">
+                        <h3>Application de gestion de contacts</h3>
+                        <p>Conception et réalisation d'une application complète permettant la création, la modification, la suppression et le filtrage dynamique de contacts. Ce projet a mis l'accent sur l'importance d'une interface utilisateur (UI) soignée, fluide et intuitive, ainsi que sur la persistance des données (sauvegarde automatique via base de données ou fichiers plats type CSV/Text) pour garantir qu'aucune information ne soit perdue à la fermeture.</p>
+                    </div>
+
+                    <div class="bloc-partie">
+                        <h3>Application Web pour DarrayTechnologie</h3>
+                        <p>Développement d'une application web dynamique pour la structure DarrayTechnologie. Ce projet s'est articulé autour du respect d'un cahier des charges strict afin de moderniser ou de faciliter la gestion interne de l'entreprise. L'accent a été mis sur la séparation claire entre la logique métier (Backend) et l'interface utilisateur (Frontend) pour offrir une expérience fluide, rapide et sécurisée</p>
+                    </div>
+
+                </div>
+            </section>
+
+        <!-- Two: HARD SKILLS (Contraste Bleu Foncé Moderne) -->
+            <section id="two" class="wrapper style2 special" style="background-color: #0f172a !important;">
+                
+                <style>
+                    .titre-section-projets {
+                        font-size: 2.5rem;
+                        font-weight: bold;
+                        text-transform: uppercase;
+                        letter-spacing: 2px;
+                        margin-bottom: 3rem;
+                        color: #ffffff;
+                    }
+
+                    /* Le conteneur en mode grille pour gérer 4 éléments */
+                    .conteneur-quatre-parties {
+                        display: grid;
+                        grid-template-columns: repeat(4, 1fr); /* 4 colonnes égales */
+                        gap: 20px;
+                        width: 100%;
+                        box-sizing: border-box;
+                    }
+
+                    /* Style de la grille des compétences avec l'effet hover */
+                    .conteneur-quatre-parties .bloc-partie {
+                        padding: 30px 20px;
+                        background: rgba(255, 255, 255, 0.04);
+                        border: 1px solid rgba(255, 255, 255, 0.08);
+                        border-radius: 6px;
+                        text-align: center;
+                        transition: all 0.3s ease;
+                    }
+
+                    .conteneur-quatre-parties .bloc-partie:hover {
+                        transform: translateY(-5px) scale(1.03);
+                        background: rgba(255, 255, 255, 0.08);
+                        border-color: #007acc;
+                        box-shadow: 0 10px 20px rgba(0, 122, 204, 0.25);
+                    }
+
+                    /* Responsive : 2 colonnes sur tablette, 1 colonne sur mobile */
+                    @media (max-width: 980px) {
+                        .conteneur-quatre-parties {
+                            grid-template-columns: repeat(2, 1fr);
+                        }
+                    }
+                    @media (max-width: 736px) {
+                        .conteneur-quatre-parties {
+                            grid-template-columns: 1fr;
+                        }
+                    }
+                </style>
+
+                <h2 class="titre-section-projets">Hard Skills</h2>
+
+                <div class="conteneur-quatre-parties">
+                    
+                    <div class="bloc-partie">
+                        <h3>Développement Web & Logiciel</h3>
+                        <p>Langages : HTML, CSS, JavaScript, Python, Java , C++, PHP</p>
+                    </div>
+
+                    <div class="bloc-partie">
+                        <h3>Systèmes & Réseaux</h3>
+                        <p>Technologies : Linux, Windows Server, Cisco Networking, Docker</p>
+                    </div>
+
+                    <div class="bloc-partie">
+                        <h3>Gestion de Données & Analyse</h3>
+                        <p>Technologies : SQL, Python, R, Tableau</p>
+                    </div>
+
+                    <div class="bloc-partie">
+                        <h3>Outils & Méthodologies</h3>
+                        <p>Technologies : Git, Jira, Scrum, Agile</p>
+                    </div>
+
+                </div>
+            </section>
+
+        <!-- Three: MON PARCOURS -->
+            <section id="three" class="wrapper style2 special" style="background-color: #131922 !important;">
+                <header class="major">
+                <h2 class="titre-section-projets">Mon Parcours</h2>
+                    <p style="color: #e0e0e0 !important;">Passionné par le développement d'applications et les infrastructures réseaux, je combine théorie académique et projets pratiques pour concevoir des solutions performantes et sécurisées.
+Découvrez mon parcours détaillé, mes compétences techniques et mes expériences en téléchargeant mon CV ci-dessous.</p>
+                </header>
+                <ul class="actions special">
+                    <li><a href="images/Curriculum Vitae de Pape Ousmane Teuve.pdf" target="_blank" class="button primary icon solid fa-download">Download</a></li>
+                </ul>
+            </section>
+
+
+        <!-- Footer -->
+            <footer id="footer">
+<!-- Début du style personnalisé -->
+<style>
+    /* 1. Force le footer en fond noir */
+    footer, #footer { 
+        background-color: #05070c !important; 
+        padding: 60px 0; /* Ajoute de l'espace interne pour respirer */
+    }
+
+    /* 2. Style des boutons réseaux sociaux (Ronds) */
+    .icons {
+        margin-bottom: 35px !important; /* Espace avec les boutons du dessous */
+        padding-left: 0;
+        list-style: none;
+    }
+
+    .icons li {
+        display: inline-block;
+        margin: 0 10px;
+    }
+
+    .icons li a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 50px;
+        height: 50px;
+        background: rgba(255, 255, 255, 0.1); 
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 50%; 
+        color: #ffffff !important;
+        text-decoration: none;
+        font-size: 1.2rem;
+        transition: all 0.3s ease;
+    }
+
+    .icons li a:hover {
+        background: #007acc; 
+        border-color: #007acc;
+        transform: translateY(-4px); 
+        box-shadow: 0 5px 15px rgba(0, 122, 204, 0.4); 
+    }
+
+    /* 3. Solution pour les boutons Mail et Numéro (Boutons rectangulaires) */
+    .conteneur-contact-boutons {
+        display: flex;
+        justify-content: center;
+        gap: 20px; /* Écart entre le bouton mail et téléphone */
+        margin-top: 30px;
+        flex-wrap: wrap; /* S'adapte sur mobile */
+    }
+
+    .bouton-contact {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 12px 24px;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 6px; /* Angles légèrement arrondis */
+        color: #ffffff !important;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 0.95rem;
+        transition: all 0.3s ease;
+    }
+
+    /* Effet hover pour les boutons de contact */
+    .bouton-contact:hover {
+        background: #007acc;
+        border-color: #007acc;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(0, 122, 204, 0.3);
+    }
+
+    /* Version mobile : alignement vertical si l'écran est petit */
+    @media (max-width: 600px) {
+        .conteneur-contact-boutons {
+            flex-direction: column;
+            align-items: center;
+        }
+        .bouton-contact {
+            width: 80%;
+            justify-content: center;
+        }
+    }
+</style>
+
+<!-- Structure HTML propre -->
+<footer id="footer">
+
+    <!-- Section des Réseaux Sociaux (Boutons ronds) -->
+    <ul class="icons">
+        <li><a href="https://www.facebook.com/papilebeau.teuw" class="icon brands fa-facebook-f" target="_blank"><span class="label">Facebook</span></a></li>
+        <li><a href="https://github.com/pvpi-ui" class="icon brands fa-github" target="_blank"><span class="label">GitHub</span></a></li>
+        <li><a href="https://www.linkedin.com/in/pape-ousmane-teuve-4aab24330/" class="icon brands fa-linkedin" target="_blank"><span class="label">LinkedIn</span></a></li>
+    </ul>
+
+    <!-- Section Contact (Boutons rectangulaires modernes) -->
+    <div class="conteneur-contact-boutons">
+        <!-- Bouton Email -->
+        <a href="mailto:pabolyteuve@gmail.com" class="bouton-contact">
+            <span>✉</span> pabolyteuve@gmail.com
+        </a>
+        
+        <!-- Bouton Téléphone -->
+        <a href="tel:+221785466812" class="bouton-contact">
+            <span>📞</span> +221 78 546 68 12
+        </a>
+    </div>
+
+</footer>
+
+            </footer>
+
+        <!-- Scripts -->
+            <script src="assets/js/jquery.min.js"></script>
+            <script src="assets/js/jquery.scrolly.min.js"></script>
+            <script src="assets/js/browser.min.js"></script>
+            <script src="assets/js/breakpoints.min.js"></script>
+            <script src="assets/js/util.js"></script>
+            <script src="assets/js/main.js"></script>
+
+    </body>
+</html>
